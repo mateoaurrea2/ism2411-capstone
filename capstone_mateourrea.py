@@ -10,7 +10,7 @@ Business Questions:
   4. How much money was put at risk by invoices entered twice, and where do
      credit memos (money vendors owe us back) cluster?
 
-AI Disclosure: I used Claude (Anthropic) to write the cleaning, analysis and chart
+AI Disclosure: I used Claude to help me write the cleaning, analysis and chart
   code, draft the PDF report and README, and draft my video script. I chose the
   dataset, reviewed the results, and recorded and presented the video myself.
 """
